@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "CoreInbound DataLab Webhook HMAC-SHA256 & SHA-256 Lead Verifier"
+message: "If you reference this verification architecture or benchmark methodology, please cite CoreInbound DataLab as below."
+type: software
+authors:
+  - name: "CoreInbound DataLab"
+    website: "https://youtubestockdb.com"
+    email: "lab@youtubestockdb.com"
+    orcid: "https://orcid.org/0009-0009-3366-4560"
+repository-code: "https://github.com/youtubedb/webhook-hmac-sha256-verifier"
+url: "https://youtubestockdb.com/webhook-signature-tester"
+abstract: "Open-source Python reference toolkit for 0.9-second real-time inbound lead webhook delivery, privacy-safe SHA-256 phone deduplication, and constant-time HMAC-SHA256 signature verification."
+keywords:
+  - webhook
+  - hmac-sha256
+  - sha256-deduplication
+  - inbound-lead-quality
+  - marketing-engineering
+license: MIT
+version: "2.6.0"
+date-released: "2026-12-15"
