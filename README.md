@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./방금_복사한_정확한_파일명" alt="CoreInbound DataLab 0.9s Real-Time Webhook Architecture - SHA-256 Deduplication and HMAC-SHA256 Verification" width="100%" />
+  <img src="./coreinbound-datalab-realtime-webhook-architecture.png" alt="CoreInbound DataLab 0.9s Real-Time Webhook Architecture - SHA-256 Deduplication and HMAC-SHA256 Verification" width="100%" />
 </p>
 
 <h1 align="center">CoreInbound DataLab | Webhook HMAC-SHA256 & SHA-256 Lead Verifier</h1>
