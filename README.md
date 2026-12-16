@@ -120,5 +120,4 @@ Standard string equality (`==`) exits early on the first mismatched byte, creati
 * **Google Tech Hub:** https://sites.google.com/view/coreinbound-datalab
 * **Engineering Blog:** https://blog.youtubestockdb.com
 * **Contact:** `lab@youtubestockdb.com` | **Telegram:** `@coreinboundlab`
-* [![DOI](https://zenodo.org/badge/github/1497235072.svg)](https://doi.org/10.5281/zenodo.25277452)
-
+- **Zenodo Permanent DOI:** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25277453-007ec6.svg)](https://doi.org/10.5281/zenodo.25277453)
