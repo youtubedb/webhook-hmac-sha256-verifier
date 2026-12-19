@@ -121,3 +121,4 @@ Standard string equality (`==`) exits early on the first mismatched byte, creati
 * **Engineering Blog:** https://blog.youtubestockdb.com
 * **Contact:** `lab@youtubestockdb.com` | **Telegram:** `@coreinboundlab`
 - **Zenodo Permanent DOI:** [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25277453-007ec6.svg)](https://doi.org/10.5281/zenodo.25277453)
+- **Architecture Deep-Dive (DEV.to):** [0.9s Real-Time Inbound Webhook & HMAC-SHA256 Benchmark](https://dev.to/coreinbound-lab/yutyubeujusigdibi-silsiganjusigdibi-09co-webhug-vs-igil-egsel-baeci-caeneolbyeol-codong-yeongyeolryul-mic-jiyeonsigan-silceug-bencimakeu-1ijp)
